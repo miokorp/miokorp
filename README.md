@@ -28,4 +28,4 @@ Method notes
 
 * Recursive logical cornering - method.html
 
-Contact: korpsystems.com
+Contact: [nrvesystems.com](https://www.nrvesystems.com)
